@@ -9,7 +9,8 @@
     "deploy": "hardhat run scripts/deploy.js",
     "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
     "node": "hardhat node",
-    "client": "npm --prefix client run dev"
+    "client": "npm --prefix client run dev",
+    "dev": "bash start-dev.sh"
   },
   "keywords": [
     "hardhat",

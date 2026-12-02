@@ -9,7 +9,15 @@ module.exports = {
   solidity: "0.8.27",
   networks: {
     hardhat: {
-      // Default local network
+      chainId: 31337,
+      accounts: {
+        count: 10,
+        accountsBalance: "150000000000000000000" // 150 ETH in wei
+      }
+    },
+    localhost: {
+      url: "http://127.0.0.1:8545",
+      chainId: 31337
     },
     sepolia: {
       url: SEPOLIA_RPC_URL,
